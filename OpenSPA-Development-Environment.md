@@ -17,6 +17,9 @@ OpenSPA uses Vagrant to create a virtual development environment in order match 
 * Type `vagrant up` into your terminal to launch the VM
 * Allow vagrant to finish setting everything up before doing anything in the VM. This may take several minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
 * Once the VM finishes initializing, type `vagrant rsync-auto`. This will put your current terminal in "watching mode." You may now minimize or otherwise set aside this terminal.
+* Default credentials:
+  * Login: vagrant
+  * Password: vagrant
 
 # Using Vagrant
 By using `vagrant rsync-auto`, Vagrant will automatically sync any files you put into the `/OpenSPA` directory to the corresponding directory on the VM. By default, this directory is `/home/OpenSPA`. The files sync in real-time, so there's no need to worry about waiting between saving a file on your machine and executing it on the VM (cool, right?!)
