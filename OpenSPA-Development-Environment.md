@@ -17,7 +17,7 @@ OpenSPA uses Vagrant to create a virtual development environment in order match 
   * Windows: `C:\vagrant\vagrant\embedded\bin\gem.bat install vagrant-vbguest`
 * Be sure you've cloned in the repository and are in the /OpenSPA directory
 * Type `vagrant up` into your terminal to launch the VM
-* Allow vagrant to finish setting everything up before doing anything in the VM. This may take several minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
+* Allow vagrant to finish setting everything up before doing anything in the VM. This will take a number of minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
 * Default credentials:
   * Login: vagrant
   * Password: vagrant
