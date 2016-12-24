@@ -5,24 +5,27 @@ OpenSPA uses Vagrant to create a virtual development environment in order match 
 #### Installation & First-Time Setup
 * Install VirtualBox if you haven't already
   * Linux: `sudo apt-get install virtualbox`
-  * Mac & Windows: https://www.virtualbox.org/wiki/Downloads 
+  * [Mac & Windows](https://www.virtualbox.org/wiki/Downloads) 
 * For Vagrant/VirtualBox to work properly, ensure you have the following BIOS settings:
   * UEFI Secure boot disabled
   * Virtualization Technology (VTx) enabled
   * Virtualization Technology Directed I/O (VTd) enabled
+* Install VirtualBox Guest Additions
+  * [Linux Instructions](http://www.htpcbeginner.com/install-virtualbox-guest-additions-on-ubuntu-debian/)
+  * Mac Instructions:  // TODO
+  * [Windows Instructions](https://docs.oracle.com/cd/E36500_01/E36502/html/qs-guest-additions.html)
 * Install Vagrant
   * Linux: `sudo apt-get install vagrant`
   * Max & Windows: https://www.vagrantup.com/downloads.html
 * Be sure you've cloned in the repository and are in the /OpenSPA directory
 * Type `vagrant up` into your terminal to launch the VM
 * Allow vagrant to finish setting everything up before doing anything in the VM. This may take several minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
-* Once the VM finishes initializing, type `vagrant rsync-auto`. This will put your current terminal in "watching mode." You may now minimize or otherwise set aside this terminal.
 * Default credentials:
   * Login: vagrant
   * Password: vagrant
 
 # Using Vagrant
-By using `vagrant rsync-auto`, Vagrant will automatically sync any files you put into the `/OpenSPA` directory to the corresponding directory on the VM. By default, this directory is `/home/OpenSPA`. The files sync in real-time, so there's no need to worry about waiting between saving a file on your machine and executing it on the VM (cool, right?!)
+By using the power of VirtualBox synced folders, any files you put into the `/OpenSPA` directory will be synced to the corresponding directory on the VM. By default, this directory is `/home/OpenSPA`. The files sync in real-time, so there's no need to worry about waiting between saving a file on your machine and executing it on the VM (cool, right?!)
 
 The development philosophy here is that you do all of the editing and file management on your own machine in your preferred way, and all of the testing and running in the VM. This way, you may still use your favorite IDE/text-editor and your favorite operating system on your own machine!
 
@@ -36,7 +39,6 @@ As for tearing down the VM when you're done working, you have a few options. `va
 #### TL;DR
 In the /OpenSPA directory: 
 * `vagrant up`
-* `vagrant rsync-auto`
 * `vagrant halt` to shut down
 * `vagrant suspend` to sleep
 * `vagrant destroy` to utterly annihilate every last byte of data
