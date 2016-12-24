@@ -1,24 +1,30 @@
 # Setting up Vagrant
-
 OpenSPA uses Vagrant to create a virtual development environment in order match the devices that OpenSPA will run on. Currently, the only OS that we are developing for is Debian 8, as that is what the BeagleBone Black natively supports. As we expand compatibility to multiple systems, more dev environments will be added. This guide will walk you through setting up the Debian virtual machine (VM) you'll need to start developing OpenSPA.
 
-#### Installation & First-Time Setup
-* Install VirtualBox if you haven't already
+### Installation & First-Time Setup
+1. **Install VirtualBox if you haven't already**
   * Linux: `sudo apt-get install virtualbox`
   * [Mac & Windows](https://www.virtualbox.org/wiki/Downloads) 
-* For Vagrant/VirtualBox to work properly, ensure you have the following BIOS settings:
+
+2. **For Vagrant/VirtualBox to work properly, ensure you have the following BIOS settings:**
   * UEFI Secure boot disabled
   * Virtualization Technology (VTx) enabled
   * Virtualization Technology Directed I/O (VTd) enabled
-* Install the latest version of Vagrant
+
+3. **Install the latest version of Vagrant**
   * [Linux, Mac & Windows](https://www.vagrantup.com/downloads.html) (Ubuntu users: install the Debian package)
-* Install the VB Guest Additions Vagrant plugin
+
+4. **Install the VB Guest Additions Vagrant plugin**
   * Mac & Linux: `vagrant plugin install vagrant-vbguest`
   * Windows: `C:\vagrant\vagrant\embedded\bin\gem.bat install vagrant-vbguest`
-* Be sure you've cloned in the repository and are in the /OpenSPA directory
-* Type `vagrant up` into your terminal to launch the VM
-* Allow vagrant to finish setting everything up before doing anything in the VM. This will take a number of minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
-* Default credentials:
+
+5. **Be sure you've cloned in the repository and are in the** `/OpenSPA` **directory**
+
+6. **Type** `vagrant up` **into your terminal to launch the VM**
+
+7. **Allow vagrant to finish setting everything up before doing anything in the VM.** This will take a number of minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
+
+Default credentials:
   * Login: vagrant
   * Password: vagrant
 
