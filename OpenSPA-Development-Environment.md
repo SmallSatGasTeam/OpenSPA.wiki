@@ -10,13 +10,11 @@ OpenSPA uses Vagrant to create a virtual development environment in order match 
   * UEFI Secure boot disabled
   * Virtualization Technology (VTx) enabled
   * Virtualization Technology Directed I/O (VTd) enabled
-* Install VirtualBox Guest Additions
-  * [Linux Instructions](http://www.htpcbeginner.com/install-virtualbox-guest-additions-on-ubuntu-debian/)
-  * Mac Instructions:  // TODO
-  * [Windows Instructions](https://docs.oracle.com/cd/E36500_01/E36502/html/qs-guest-additions.html)
 * Install Vagrant
-  * Linux: `sudo apt-get install vagrant`
-  * Max & Windows: https://www.vagrantup.com/downloads.html
+  * [Linux, Mac & Windows](https://www.vagrantup.com/downloads.html) (Ubuntu users: install the Debian package)
+* Install the VB Guest Additions Vagrant plugin
+  * Mac & Linux: `vagrant plugin install vagrant-vbguest`
+  * [Windows Instructions](https://docs.oracle.com/cd/E36500_01/E36502/html/qs-guest-additions.html)
 * Be sure you've cloned in the repository and are in the /OpenSPA directory
 * Type `vagrant up` into your terminal to launch the VM
 * Allow vagrant to finish setting everything up before doing anything in the VM. This may take several minutes, and it might appear to be stuck at times. Just give it time. A _lot_ of time. Sometimes it may be a bit finicky and fail to initialize with some error; if that happens, just enter `vagrant destroy` and try again.
