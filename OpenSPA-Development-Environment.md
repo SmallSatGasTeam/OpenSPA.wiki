@@ -18,8 +18,8 @@ OpenSPA uses Vagrant to create a virtual development environment in order match 
   * Mac & Linux: `vagrant plugin install vagrant-vbguest`
   * Windows: `C:\vagrant\vagrant\embedded\bin\gem.bat install vagrant-vbguest`
   * If installation of the vagrant-vbguest fails update the sources
-  * `C:\vagrant\vagrant\embedded\bin\gem.bat sources --remove https://rubygems.org/`
-  * `C:\vagrant\vagrant\embedded\bin\gem.bat sources -a http://rubygems.org/`
+  ** `C:\vagrant\vagrant\embedded\bin\gem.bat sources --remove https://rubygems.org/`
+  ** `C:\vagrant\vagrant\embedded\bin\gem.bat sources -a http://rubygems.org/`
 
 5. **Be sure you've cloned in the repository and are in the** `/OpenSPA` **directory**
 
